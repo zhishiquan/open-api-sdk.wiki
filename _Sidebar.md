@@ -1,5 +1,5 @@
-1. Dependency
-  - 项目依赖
+1. [Dependency](#dependency)
+  - [项目依赖](#dependency)
 
 2. Build
   - 构建
