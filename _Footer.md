@@ -1,1 +1,1 @@
-![由知识圈提供技术支持](https://webstatic-1252911372.cos.ap-guangzhou.myqcloud.com/template/logo2.jpeg)
+![由知识圈提供技术支持](https://image.artyears.cn/template/zhishiquan_logo.jpg)
