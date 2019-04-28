@@ -63,7 +63,7 @@ class OpenApiTest {
 }
 ```
 
-#### Core Function Api
+#### Api
 ```java
 /**
  * create attendance function
