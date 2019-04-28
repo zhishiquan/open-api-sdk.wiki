@@ -63,6 +63,35 @@ class OpenApiTest {
 }
 ```
 
+#### Core Function Api
+```java
+/**
+ * create attendance function
+ * params:
+ *   AttendanceCreate
+ *     - name  | attendance name
+ *     - creator | attendance creator
+ *     - startTime | attendance startTime
+ *     - endTime | attendance endTime
+ *     - money | attendance price
+ *     - ratio | return reward rate of your price where attendance finish
+ *     - failDay | how many days miss where consider failure
+ *     - mobile | teacher's mobile number
+ */
+AttendanceCreateResponse createAttendance(AttendanceCreate attendanceCreate);
+
+/**
+ * create attendance function
+ * params:
+ *   AttendanceHideCtrl
+ *     - activityId | return by [createAttendance] 
+ *     - isHide | is hide attendance  ex: true - hide, false - show
+ */
+AttendanceHideCtrlResponse attendanceHideCtrl(AttendanceHideCtrl attendanceHideCtrl);
+```
+
+
+
 #### Note
 1. OpenApiClient instance should cache up, in order to use it next time.
 
