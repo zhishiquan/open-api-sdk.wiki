@@ -1,4 +1,4 @@
-#### <span id='dependency'>项目依赖</span>
+#### 项目依赖
    - JDK1.8+
    - Maven
    - Git
