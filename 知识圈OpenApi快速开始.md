@@ -4,7 +4,7 @@
    - Git
 
 
-#### [构建](#build)
+#### 构建
 ```bash
     //使用https或者ssh从Github中将源代码clone到本地
     git clone git@github.com:zhishiquan/open-api-sdk.git
@@ -67,3 +67,6 @@ class OpenApiTest {
         }
 }
 ```
+
+#### 注意事项
+    - OpenApiClient的实例应该保存下来长期使用
