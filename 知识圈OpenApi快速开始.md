@@ -68,20 +68,20 @@ class OpenApiTest {
 }
 ```
 
-#### Api
+#### 主要函数
 ```java
 /**
  * create attendance function
  * params:
  *   AttendanceCreate
- *     - name  | attendance name
- *     - creator | attendance creator
- *     - startTime | attendance startTime
- *     - endTime | attendance endTime
- *     - money | attendance price
- *     - ratio | return reward rate of your price where attendance finish
- *     - failDay | how many days miss where consider failure
- *     - mobile | teacher's mobile number
+ *     - name  | 训练营名称
+ *     - creator | 训练营发起人名称
+ *     - startTime | 训练营开始时间
+ *     - endTime | 训练营结束时间
+ *     - money | 训练营报名价格 (报名费 + 奖金)
+ *     - ratio | 训练营奖金比例 (money * ratio = 奖金金额,  剩下的就是给老师的报名费)
+ *     - failDay | 允许失败天数
+ *     - mobile | 老师的手机号码
  */
 AttendanceCreateResponse createAttendance(AttendanceCreate attendanceCreate);
 
@@ -89,8 +89,8 @@ AttendanceCreateResponse createAttendance(AttendanceCreate attendanceCreate);
  * create attendance function
  * params:
  *   AttendanceHideCtrl
- *     - activityId | return by [createAttendance] 
- *     - isHide | is hide attendance  ex: true - hide, false - show
+ *     - activityId | 在[创建训练营接口中返回]
+ *     - isHide | 是否隐藏 例子:true - 隐藏, false - 显示
  */
 AttendanceHideCtrlResponse attendanceHideCtrl(AttendanceHideCtrl attendanceHideCtrl);
 ```
