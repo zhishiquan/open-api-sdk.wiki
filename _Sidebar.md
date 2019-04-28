@@ -7,7 +7,7 @@
 3. [Usage](#usage)
   - [使用方法](#使用方法)
 
-4.[Api](#Api)
+4. [Api](#Api)
   - [主要函数Api](#主要函数Api)
 
 5. [Note](#note)
